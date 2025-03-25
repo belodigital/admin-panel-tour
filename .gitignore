@@ -1,48 +1,38 @@
-# Wordpress - ignore core, configuration, examples, uploads and logs.
-# https://github.com/github/gitignore/blob/main/WordPress.gitignore
+# Ignore OS junk
+.DS_Store
+Thumbs.db
 
-# Core
-#
-# Note: if you want to stage/commit WP core files
-# you can delete this whole section/until Configuration.
-/wp-admin/
-/wp-content/index.php
-/wp-content/languages
-/wp-content/plugins/index.php
-/wp-content/themes/index.php
-/wp-includes/
-/index.php
-/license.txt
-/readme.html
-/wp-*.php
-/xmlrpc.php
+# Ignore PHPStorm/VSCode/IDE files
+.idea/
+.vscode/
 
-# Configuration
-wp-config.php
+# Ignore node dependencies (in case you use npm for assets)
+node_modules/
+npm-debug.log
+yarn.lock
+package-lock.json
 
-# Example themes
-/wp-content/themes/twenty*/
+# Ignore Composer dependencies (if any)
+vendor/
+composer.lock
 
-# Example plugin
-/wp-content/plugins/hello.php
+# Ignore WordPress core and uploads if present
+wp-content/uploads/
+wp-content/cache/
+wp-content/upgrade/
 
-# Uploads
-/wp-content/uploads/
+# Ignore build tools output (if using Webpack/Gulp etc.)
+dist/
+build/
 
-# Log files
+# Ignore backups or logs
 *.log
+*.bak
+*.tmp
 
-# htaccess
-/.htaccess
+# Ignore translation files that are generated
+*.mo
+*.po~
 
-# All plugins
-#
-# Note: If you wish to whitelist plugins,
-# uncomment the next line
-#/wp-content/plugins
-
-# All themes
-#
-# Note: If you wish to whitelist themes,
-# uncomment the next line
-#/wp-content/themes
+# Ignore SASS/LESS cache (if using)
+.sass-cache/
