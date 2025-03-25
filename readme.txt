@@ -8,6 +8,12 @@ Stable tag: 1.0.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
+== ⚠️ Warning: License Required for Commercial Use ==
+
+This plugin uses the Intro.js library, which is free for non-commercial use. If you intend to use this plugin in a commercial environment, you must obtain a commercial license from https://introjs.com.
+
+Failure to comply may violate the terms of the Intro.js license.
+
 == Short Description ==
 Admin Panel Tour helps you create interactive guided tours in the WordPress admin panel. Perfect for onboarding, training, and step-by-step instructions.
 
