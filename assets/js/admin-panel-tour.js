@@ -22,8 +22,6 @@ function wpatStartTour() {
     var aptoTargetPage = apto_data.target_page;
     var aptoMatchingTours = apto_data.tours.filter(tour => tour.apto_target_page === aptoTargetPage);
 
-    console.log(aptoTargetPage);
-
     if (!aptoMatchingTours.length) {
         console.warn("No tours available for this page.");
         alert("No tours available for this page.");
